@@ -1,0 +1,17 @@
+AWS ACCESS LOG ANALYSIS
+=======================
+Total Requests: 200
+Successful Requests: 102
+4xx Errors: 64
+5xx Errors: 34
+Unique Visitors: 6
+
+Most Visited Pages:
+/health: 47
+/about: 46
+/students: 37
+/students/S101: 37
+/: 33
+
+Peak Traffic Hour:
+12:00
